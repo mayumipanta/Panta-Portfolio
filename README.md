@@ -1,4 +1,5 @@
 👋 Hello, I'm [Mayumi Panta]
+
 I'm a passionate web developer who loves turning ideas into interactive, user-friendly websites. I specialize in front-end development using HTML, CSS, JavaScript, and modern frameworks like React and Vue. I also enjoy exploring back-end technologies and building full-stack applications.
 
 🚀 What I Do
